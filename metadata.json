@@ -1,0 +1,5 @@
+{
+  "name": "Smart Charge Navigator",
+  "description": "An AI-powered EV route optimizer and dashboard minimizing range anxiety through multi-criteria optimization.",
+  "requestFramePermissions": []
+}
